@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>All Balveer — Roast Board</title>
+<style>
+  * { box-sizing: border-box; }
+  body, html { height: 100%; margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background:#111; color:#fff }
+  .hero { position: relative; height: 100vh; width: 100%; overflow: hidden; display: grid; place-items: center; }
+  .hero img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(14px); transform: scale(1.08); }
+  .hero::after{ content:""; position: absolute; inset: 0; background: rgba(0,0,0,.35); pointer-events: none; }
+
+  .msg-wrap { position: relative; max-width: min(760px, 94vw); padding: 20px; border-radius: 22px; isolation: isolate; }
+  .msg-wrap::before{
+    content:""; position:absolute; inset:0; border-radius: inherit; padding: 2px;
+    background:
+      linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0)) padding-box,
+      conic-gradient(from 180deg at 50% 50%, #7dd3fc, #a78bfa, #f472b6, #f59e0b, #34d399) border-box;
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor; mask-composite: exclude; z-index: -1;
+  }
+
+  .msg {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+    border-radius: 18px; padding: 20px 22px; color: #fff; line-height: 1.45;
+    border: 1px solid rgba(255,255,255,0.12); position: relative;
+  }
+  .msg h2{ margin: 0 0 10px; font-size: 22px; letter-spacing: .2px; }
+  .list { margin: 8px 0 0; padding: 0; list-style: none; }
+  .list li { padding: 10px 12px; border-radius: 10px; margin: 8px 0; background: rgba(0,0,0,0.18); font-size: 15px; }
+  .list li strong { display:block; font-weight:700; margin-bottom:4px; }
+  .meta { margin-top:12px; font-size:13px; opacity:.85; }
+
+  .msg::after{
+    content:""; position:absolute; left:28px; bottom:-10px; width:18px; height:18px; rotate:45deg;
+    background: inherit; border-left: 1px solid rgba(255,255,255,0.12); border-bottom: 1px solid rgba(255,255,255,0.12);
+    backdrop-filter: inherit; -webkit-backdrop-filter: inherit;
+  }
+
+  .btn-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    background: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    display: inline-block;
+  }
+  .btn.fb { background: #1877F2; }
+  .footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    opacity: 0.8;
+  }
+
+  @media (max-width:480px){
+    .msg h2{ font-size:20px } .list li{ font-size:14px }
+  }
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <img class="bg" src="https://images.unsplash.com/photo-1519608425089-7f3bfa6f6bb8?q=80&w=1920&auto=format&fit=crop" alt="Background" />
+
+  <div class="msg-wrap">
+    <div class="msg">
+      <h2>🔰 BALVEER KI GAND'S — </h2>
+
+      <ol class="list">
+        <li><strong>No 1 — Seenu</strong> SEENU YEH EK AISA GAND MARA BALVEER KI GAND HE KII ISKI AAJKAL KII LADKYA BHI AAKR GAND MARKE CHALI JATI HE ISLYE YEH SEENU BALVEER KI GAND BNGYA .</li>
+        <li><strong>No 2 — Mustkeem</strong> YEH APNE AAP KO BAHUT BADA CHODA SMJTA HE PAR YEH EK MUTTHI MARNE WALA NAKAM AASHIQ HE JISKI WJHA SE YEH BHI BALVEER KI GAND BNGYA ..</li>
+        <li><strong>No 3 — Owner Rihan</strong> YEH EK AISA AKELA SHAKS HE JO CHUT KE NAAM PAR SEXY VIDEO SE KAAM CHALA LETA HE PAR MUTTHI MARTE HII ISKO CHAKKAR AATE HE ISLYE YEH BHI BALVEER KI GAND SABIT HUA....</li>
+        <li><strong>No 4 — Aryan</strong> YEH APNE AAP KO BAHUT BADA CHODA SMJTA HE PAR YEH EK MUTTHI MARNE WALA NAKAM AASHIQ HE JISKI WJHA SE YEH BHI BALVEER KI GAND BNGYA ..</li>
+        <li><strong>No 5 — Arman</strong> YEH EK MATR AISA SHKS HE JO SAREEF AUR SANSKARI HE THNKSS UMMMAH🤭.</li>
+      </ol>
+
+      <div class="Arman shab here">— Yeh sab hi balveer ki gand he.</div>
+
+      <div class="btn-container">
+        <a href="https://example.com" class="btn">Dusre Website</a>
+        <a href="https://facebook.com" class="btn fb">Facebook</a>
+      </div>
+
+      <div class="footer">Made by Aryan</div>
+    </div>
+  </div>
+</section>
+
+</body>
+  </html>
+  
